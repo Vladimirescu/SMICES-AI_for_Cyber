@@ -10,8 +10,8 @@ This repository will contain all lectures, labs and project resources, code temp
 |    2    |  14.10  | _Optimization & Linear Networks_ |[slides](course/C2-LinerNets&Optimization.pdf) |
 |    3    |  28.10   | _Deep Neural Networks_ |[slides](course/C3-DNNs.pdf) |
 |    4    |  11.11   | _Convolutional Neural Networks_ | [slides](course/C4-CNNs.pdf) |
-|    5    |  25.11   | _**Written Mid-term Exam**_ |  |
-|    6    |  9.12  | _Recurrent Neural Networks_ |  |
+|    5    |  25.11   | _**Written Mid-term Exam**_ | results are available on Moodle  |
+|    6    |  9.12  | _Recurrent Neural Networks_ | [slides](course/C5-RNNs.pdf) |
 |    7    |  13.01  | **Lab Homework Presentations** | |    
 |    8    |  20.01    | **Lab Homework Presentations** |  |  
 |    -    |  **TBA**    | **Written Final Exam** |    |
